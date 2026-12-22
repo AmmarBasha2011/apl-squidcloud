@@ -1,0 +1,20 @@
+{
+  "name": "squidcloud",
+  "package": "squidcloud-client",
+  "version": "1.0.0",
+  "title": "مكتبة squidcloud للغة APL",
+  "description": "مكتبة squidcloud للغة APL. كلمات عربية للغة APL تلف حزمة squidcloud.",
+  "entry": "squidcloud_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "squidcloud-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "squidcloud"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-squidcloud"
+}
